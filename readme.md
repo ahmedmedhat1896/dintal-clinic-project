@@ -1,0 +1,1 @@
+the nain idea of the project 
