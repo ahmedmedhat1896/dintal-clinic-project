@@ -1,1 +1,1 @@
-the nain idea of the project 
+the main idea of the project 
