@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024"><title>Admin Dashboard</title>
+<rect width="1440" height="1024" fill="#F4F7FC"/>
+<rect x="0" y="0" width="260" height="1024" fill="#2563EB"/>
+<text x="34" y="66" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="start">✦</text>
+<text x="76" y="62" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="start">Good Smile</text>
+<line x1="24" y1="96" x2="236" y2="96" stroke="#6EA0F8"/>
+<rect x="16" y="126" width="228" height="54" rx="10" fill="#5793F3" stroke="none"/>
+<text x="38" y="160" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">⌂</text>
+<text x="76" y="160" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start">Dashboard</text>
+<text x="38" y="236" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">♙</text>
+<text x="76" y="236" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start">Users</text>
+<text x="38" y="312" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">✚</text>
+<text x="76" y="312" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start">Doctors</text>
+<text x="38" y="388" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">▦</text>
+<text x="76" y="388" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start">Services</text>
+<text x="38" y="464" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">◷</text>
+<text x="76" y="464" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start">Appointments</text>
+<line x1="24" y1="546" x2="236" y2="546" stroke="#6EA0F8"/>
+<text x="38" y="604" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">↪</text>
+<text x="76" y="604" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start">Logout</text>
+<rect x="260" y="0" width="1180" height="90" rx="0" fill="#FFFFFF" stroke="none"/>
+<line x1="260" y1="90" x2="1440" y2="90" stroke="#E2E8F0"/>
+<text x="1178" y="54" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#2563EB" text-anchor="start">●</text>
+<text x="1210" y="54" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172554" text-anchor="start">Admin User</text>
+<text x="310" y="154" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#172554" text-anchor="start">Admin Dashboard</text>
+<text x="310" y="220" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#64748B" text-anchor="start">Clinic overview and management shortcuts</text>
+<rect x="310" y="270" width="320" height="140" rx="16" fill="#FFFFFF" stroke="none"/><text x="334" y="328" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#2563EB" text-anchor="start">128</text><text x="334" y="366" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748B" text-anchor="start">Registered Patients</text>
+<rect x="660" y="270" width="320" height="140" rx="16" fill="#FFFFFF" stroke="none"/><text x="684" y="328" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#2563EB" text-anchor="start">8</text><text x="684" y="366" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748B" text-anchor="start">Active Doctors</text>
+<rect x="1010" y="270" width="320" height="140" rx="16" fill="#FFFFFF" stroke="none"/><text x="1034" y="328" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#2563EB" text-anchor="start">42</text><text x="1034" y="366" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748B" text-anchor="start">Appointments This Month</text>
+<rect x="310" y="450" width="700" height="360" rx="16" fill="#FFFFFF" stroke="none"/>
+<text x="340" y="500" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#172554" text-anchor="start">Recent Appointments</text>
+<rect x="340" y="530" width="640" height="48" rx="8" fill="#EFF6FF" stroke="none"/>
+<text x="360" y="560" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#172554" text-anchor="start">Patient</text>
+<text x="540" y="560" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#172554" text-anchor="start">Doctor</text>
+<text x="710" y="560" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#172554" text-anchor="start">Date</text>
+<text x="850" y="560" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#172554" text-anchor="start">Status</text>
+<rect x="340" y="572" width="640" height="52" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="360" y="604" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#172554" text-anchor="start">Ahmed Medhat</text>
+<text x="540" y="604" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#64748B" text-anchor="start">Dr. Sara Mohamed</text>
+<text x="710" y="604" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#64748B" text-anchor="start">25 Nov 2026</text>
+<text x="850" y="604" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#2563EB" text-anchor="start">Confirmed</text>
+<rect x="340" y="634" width="640" height="52" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="360" y="666" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#172554" text-anchor="start">Mariam Ali</text>
+<text x="540" y="666" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#64748B" text-anchor="start">Dr. Omar Ali</text>
+<text x="710" y="666" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#64748B" text-anchor="start">25 Nov 2026</text>
+<text x="850" y="666" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#2563EB" text-anchor="start">Pending</text>
+<rect x="340" y="696" width="640" height="52" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="360" y="728" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#172554" text-anchor="start">Youssef Samir</text>
+<text x="540" y="728" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#64748B" text-anchor="start">Dr. Sara Mohamed</text>
+<text x="710" y="728" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#64748B" text-anchor="start">26 Nov 2026</text>
+<text x="850" y="728" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#2563EB" text-anchor="start">Confirmed</text>
+<rect x="1040" y="450" width="350" height="360" rx="16" fill="#EFF6FF" stroke="none"/>
+<text x="1070" y="500" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#172554" text-anchor="start">Quick Actions</text>
+<rect x="1070" y="530" width="290" height="50" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="1090" y="562" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#2563EB" text-anchor="start">Manage Users</text>
+<rect x="1070" y="600" width="290" height="50" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="1090" y="632" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#2563EB" text-anchor="start">Manage Doctors</text>
+<rect x="1070" y="670" width="290" height="50" rx="10" fill="#FFFFFF" stroke="#E2E8F0"/>
+<text x="1090" y="702" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#2563EB" text-anchor="start">Manage Services</text>
+</svg>
