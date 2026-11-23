@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024"><title>Manage Dental Services</title>
+<rect width="1440" height="1024" fill="#F4F7FC"/>
+<rect x="0" y="0" width="260" height="1024" fill="#2563EB"/>
+<text x="34" y="66" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#FFFFFF" text-anchor="start">✦</text>
+<text x="76" y="62" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF" text-anchor="start">Good Smile</text>
+<line x1="24" y1="96" x2="236" y2="96" stroke="#6EA0F8"/>
+<text x="38" y="160" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">⌂</text>
+<text x="76" y="160" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start">Dashboard</text>
+<text x="38" y="236" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">♙</text>
+<text x="76" y="236" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start">Users</text>
+<text x="38" y="312" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">✚</text>
+<text x="76" y="312" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start">Doctors</text>
+<rect x="16" y="354" width="228" height="54" rx="10" fill="#5793F3" stroke="none"/>
+<text x="38" y="388" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">▦</text>
+<text x="76" y="388" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start">Services</text>
+<text x="38" y="464" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">◷</text>
+<text x="76" y="464" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start">Appointments</text>
+<line x1="24" y1="546" x2="236" y2="546" stroke="#6EA0F8"/>
+<text x="38" y="604" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="start">↪</text>
+<text x="76" y="604" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF" text-anchor="start">Logout</text>
+<rect x="260" y="0" width="1180" height="90" rx="0" fill="#FFFFFF" stroke="none"/>
+<line x1="260" y1="90" x2="1440" y2="90" stroke="#E2E8F0"/>
+<text x="1178" y="54" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="700" fill="#2563EB" text-anchor="start">●</text>
+<text x="1210" y="54" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#172554" text-anchor="start">Admin User</text>
+<text x="310" y="154" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="700" fill="#172554" text-anchor="start">Manage Dental Services</text>
+<text x="310" y="205" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="400" fill="#64748B" text-anchor="start">Create and update dental services and automatic session rules.</text>
+<rect x="1210" y="175" width="180" height="42" rx="8" fill="#2563EB" stroke="none"/>
+<text x="1300" y="202" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Add New Service</text>
+<rect x="310" y="250" width="1080" height="58" rx="10" fill="#EFF6FF" stroke="none"/>
+<text x="340" y="286" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#172554" text-anchor="start">Service</text>
+<text x="650" y="286" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#172554" text-anchor="start">Sessions</text>
+<text x="820" y="286" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#172554" text-anchor="start">Interval</text>
+<text x="1000" y="286" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#172554" text-anchor="start">Duration</text>
+<text x="1190" y="286" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#172554" text-anchor="start">Status</text>
+<text x="1300" y="286" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#172554" text-anchor="start">Action</text>
+<rect x="310" y="323" width="1080" height="70" rx="10" fill="#FFFFFF" stroke="none"/>
+<text x="340" y="363" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#172554" text-anchor="start">General Checkup</text>
+<text x="650" y="363" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#64748B" text-anchor="start">1</text>
+<text x="820" y="363" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#64748B" text-anchor="start">—</text>
+<text x="1000" y="363" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#64748B" text-anchor="start">30 min</text>
+<text x="1190" y="363" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#16A34A" text-anchor="start">Active</text>
+<text x="1300" y="363" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563EB" text-anchor="start">Edit</text>
+<rect x="310" y="409" width="1080" height="70" rx="10" fill="#FFFFFF" stroke="none"/>
+<text x="340" y="449" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#172554" text-anchor="start">Cleaning</text>
+<text x="650" y="449" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#64748B" text-anchor="start">2</text>
+<text x="820" y="449" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#64748B" text-anchor="start">14 days</text>
+<text x="1000" y="449" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#64748B" text-anchor="start">45 min</text>
+<text x="1190" y="449" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#16A34A" text-anchor="start">Active</text>
+<text x="1300" y="449" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563EB" text-anchor="start">Edit</text>
+<rect x="310" y="495" width="1080" height="70" rx="10" fill="#FFFFFF" stroke="none"/>
+<text x="340" y="535" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#172554" text-anchor="start">Filling</text>
+<text x="650" y="535" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#64748B" text-anchor="start">2</text>
+<text x="820" y="535" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#64748B" text-anchor="start">7 days</text>
+<text x="1000" y="535" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#64748B" text-anchor="start">60 min</text>
+<text x="1190" y="535" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#16A34A" text-anchor="start">Active</text>
+<text x="1300" y="535" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563EB" text-anchor="start">Edit</text>
+<rect x="310" y="581" width="1080" height="70" rx="10" fill="#FFFFFF" stroke="none"/>
+<text x="340" y="621" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#172554" text-anchor="start">Root Canal</text>
+<text x="650" y="621" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#64748B" text-anchor="start">3</text>
+<text x="820" y="621" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#64748B" text-anchor="start">7 days</text>
+<text x="1000" y="621" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#64748B" text-anchor="start">60 min</text>
+<text x="1190" y="621" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" fill="#16A34A" text-anchor="start">Active</text>
+<text x="1300" y="621" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" fill="#2563EB" text-anchor="start">Edit</text>
+<rect x="310" y="750" width="1080" height="86" rx="12" fill="#EFF6FF" stroke="none"/>
+<text x="335" y="785" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="700" fill="#172554" text-anchor="start">Scheduling rule</text>
+<text x="335" y="812" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="400" fill="#64748B" text-anchor="start">Future sessions are generated from the configured session count and interval, then matched to real availability.</text>
+</svg>

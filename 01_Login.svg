@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1024" viewBox="0 0 1440 1024">
+<title>01 Login</title>
+<rect width="1440" height="1024" fill="#F4F7FC"/>
+<rect x="0" y="0" width="600" height="1024" rx="0" fill="#2563EB" stroke="none"/>
+<text x="72" y="82" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="start">✦</text>
+<text x="122" y="80" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="start">Good Smile</text>
+<text x="300" y="430" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF" text-anchor="middle">Your Smile, Our Priority.</text>
+<text x="300" y="470" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#DBEAFE" text-anchor="middle">Professional dental care, made simple</text>
+<text x="760" y="300" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="700" fill="#172554" text-anchor="start">Welcome Back!</text>
+<text x="760" y="338" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#64748B" text-anchor="start">Sign in to your account to continue</text>
+<text x="760" y="410" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#172554" text-anchor="start">Email Address</text><rect x="760" y="422" width="460" height="48" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/><text x="776" y="453" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#94A3B8" text-anchor="start">Enter your email address</text>
+<text x="760" y="510" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#172554" text-anchor="start">Password</text><rect x="760" y="522" width="460" height="48" rx="8" fill="#FFFFFF" stroke="#E2E8F0"/><text x="776" y="553" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#94A3B8" text-anchor="start">Enter your password</text>
+<text x="760" y="610" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="400" fill="#64748B" text-anchor="start">Remember Me</text>
+<text x="1220" y="610" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#2563EB" text-anchor="end">Forgot Password?</text>
+<rect x="760" y="650" width="460" height="52" rx="10" fill="#2563EB" stroke="none"/><text x="990.0" y="683" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">Sign In</text>
+<text x="990" y="742" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="500" fill="#64748B" text-anchor="middle">Don&#x27;t have an account?  Sign Up</text>
+</svg>
