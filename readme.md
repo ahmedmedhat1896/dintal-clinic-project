@@ -64,7 +64,7 @@ dental_clinic/
 1. Install XAMPP on your computer.
 2. Clone this repository:
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   https://github.com/ahmedmedhat1896/dintal-clinic-project
    ```
 3. Move the project folder into the `htdocs` directory.
 4. Start Apache and MySQL from XAMPP.
