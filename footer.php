@@ -1,0 +1,1 @@
+</main><?php if(current_user()): ?></div></div><?php else: ?><footer class="footer">© <?=date('Y')?> Good Smile Dental Clinic · Your smile matters.</footer><?php endif; ?><script src="/dental_clinic/assets/js/app.js"></script></body></html>
